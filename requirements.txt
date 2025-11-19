@@ -1,0 +1,8 @@
+ipykernel
+langchain
+langchain-community
+langchain-ollama
+langchain-huggingface
+sentence-transformers
+dotenv
+langchain-chroma
